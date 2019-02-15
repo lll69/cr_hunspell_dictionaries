@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88d894f1_5c4cd837",
+        "filename": "COPYING",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-02-15T14:23:22Z",
+      "side": 1,
+      "message": "Do we need both COPYING and LICENSE? Will they be merged later?",
+      "range": {
+        "startLine": 1,
+        "startChar": 29,
+        "endLine": 1,
+        "endChar": 36
+      },
+      "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b97dffe_118dcdc3",
+        "filename": "COPYING.LESSER",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-02-15T14:23:22Z",
+      "side": 1,
+      "message": "So this will merged into LICENSE file later?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 3
+      },
+      "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
