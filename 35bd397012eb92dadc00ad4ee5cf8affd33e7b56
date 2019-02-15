@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "a2f730b1_1976a190",
+        "filename": "COPYING",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-02-15T15:02:50Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "ccf90969_97d6b69b",
+      "range": {
+        "startLine": 1,
+        "startChar": 29,
+        "endLine": 1,
+        "endChar": 36
+      },
+      "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b97dffe_118dcdc3",
         "filename": "COPYING.LESSER",
         "patchSetId": 4
@@ -93,6 +117,30 @@
       "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "519aad71_8df7a002",
+        "filename": "COPYING.LESSER",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-02-15T15:02:50Z",
+      "side": 1,
+      "message": "Did not notice it in there. Thank you for the pointer. I\u0027m guessing this file will be removed once licenses.py can read the LICENSE file, right?",
+      "parentUuid": "355c8e3c_4224985f",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 3
+      },
+      "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
