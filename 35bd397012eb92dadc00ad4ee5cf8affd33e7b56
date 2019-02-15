@@ -141,6 +141,30 @@
       "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e5132d8f_1ce6d1aa",
+        "filename": "COPYING.LESSER",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1105777
+      },
+      "writtenOn": "2019-02-15T15:10:15Z",
+      "side": 1,
+      "message": "That would be my understanding. Perhaps the script could be changed to \u0027LICENSE if present, else COPYING\u0027, but I imagine some verification needs to happen before that can be trusted.",
+      "parentUuid": "519aad71_8df7a002",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 3
+      },
+      "revId": "35bd397012eb92dadc00ad4ee5cf8affd33e7b56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
