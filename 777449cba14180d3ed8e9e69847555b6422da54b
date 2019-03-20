@@ -46,6 +46,30 @@
       "revId": "777449cba14180d3ed8e9e69847555b6422da54b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd89e547_fe739dc8",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1164609
+      },
+      "writtenOn": "2019-03-20T21:26:28Z",
+      "side": 1,
+      "message": "You also need a LICENSE file.\n\nhttps://chromium.googlesource.com/chromium/src.git/+/master/docs/adding_to_third_party.md#Add-a-LICENSE-file-and-run-related-checks",
+      "parentUuid": "aaf32d0d_8d8056ab",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 42
+      },
+      "revId": "777449cba14180d3ed8e9e69847555b6422da54b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
