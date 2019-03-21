@@ -70,6 +70,30 @@
       "revId": "777449cba14180d3ed8e9e69847555b6422da54b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c6ddccef_d8fdf5d4",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1331877
+      },
+      "writtenOn": "2019-03-21T12:37:13Z",
+      "side": 1,
+      "message": "Robert, the other 3rd party dictionaries don\u0027t have their individual LICENSE files. Rather, there is a single LICENSE file in the repo, which lists a few licenses (Apache 2.0, GNU Lesser General Public 1/2.1/3 and Mozilla Public License). Should I add a copy of the MIT license to that file?",
+      "parentUuid": "fd89e547_fe739dc8",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 42
+      },
+      "revId": "777449cba14180d3ed8e9e69847555b6422da54b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
