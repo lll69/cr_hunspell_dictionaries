@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b90ddc4_f6061b41",
+        "filename": "README_xx_XX.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1105777
+      },
+      "writtenOn": "2019-07-16T14:54:49Z",
+      "side": 1,
+      "message": "Ironically, a spelling error.",
+      "range": {
+        "startLine": 6,
+        "startChar": 55,
+        "endLine": 6,
+        "endChar": 64
+      },
+      "revId": "3a0e60d07ba4278716b2f098308c5644a05fb096",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07e4901e_e29f3099",
+        "filename": "xx_XX.aff",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1105777
+      },
+      "writtenOn": "2019-07-16T14:54:49Z",
+      "side": 1,
+      "message": "Are these trailing spaces?",
+      "range": {
+        "startLine": 46,
+        "startChar": 26,
+        "endLine": 46,
+        "endChar": 27
+      },
+      "revId": "3a0e60d07ba4278716b2f098308c5644a05fb096",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
