@@ -1,13 +1,43 @@
-Licenca:
+Licence
+--------
 
-Sve datoteke su izdate pod Gnuovom Slabijom opštom javnom licencom (GNU LGPL) kako je objavljuje Zadužbina za slobodni softver (FSF); bilo verzije 2.1 te Licence, bilo (po vašem nahođenju) koje novije verzije. 
+All files are covered by GNU General Public License, version 3: 
 
-Dozvoljena je upotreba ovog izdanja rečnika pod uslovima Moziline javne licence u verziji 1.1 ili novije (MPL) kao i pod uslovima Gnuove Opšte javne licence 
-verzije u verziji 2 ili novije (GNU GPL).
+https://www.gnu.org/licenses/gpl-3.0.en.html
 
-Dozvoljena je upotreba ovog izdanja rečnika pod uslovima Kriejtiv komons Autorstvo-Deliti pod istim uslovima 3.0 Unported licencom (Creative Commons BY-SA Unported) kako je objavljuje organizacija Kriejtiv komons.
+About
+------
 
-Provera pisanja je zasnovana na srpskom GNU aspel rečniku koji je priredio Goran Rakić (http://srpski.org/aspell) uz sve potrebne dozvole za reizdavanje i relicenciranje. Izdanje uključuje ispravke i dopune koje su priredili Ranko Tomić (ranko na cirilica tačka org) i Miloš Komarčević (kmilos na gmail tačka com).
+Spell-check is based on Serbian Hunspell dictionary authored by Milutin Smiljanić (msmiljanic.gm@gmail.com).
 
-Spisak se sastoji od 222045 reči i oblika.
+The dictionary covers 3,4 million words and word forms. 
 
+Two otherwise identical dictionaries and affix rules are available for Cyrillic and Latin Alphabet:
+
+sr.dic, sr.aff - Serbian Cyrillic alphabet
+sh.dic, sh.aff - Serbian Latin alphabet
+
+------------------------------------------------------------------------------------------------------------
+
+Лиценца
+--------
+
+Све датотеке су издате под условима ГНУ-ове Опште Јавне Лиценце у верзији 3:
+
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+Незваничан превод:
+https://alas.matf.bg.ac.rs/~mr99164/ojl-3.0.html
+
+О програму
+-----------
+
+Провера писања заснована је на српском Hunspell речнику који је приредио Милутин Смиљанић
+(msmiljanic.gm@gmail.com).
+
+Речник прекрива 3,4 милиона речи и облика.
+
+Два иначе идентична речника и правила мењања речи доступна су за ћирилично и латинично писмо:
+
+sr.dic, sr.aff - Ћирилица
+sh.dic, sh.aff - Латиница
