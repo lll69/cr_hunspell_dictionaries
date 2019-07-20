@@ -1,19 +1,12 @@
-Provera pisanja za srpski jezik (ćirilicom i latinicom) za Hunspel
+Licenca:
 
-OpenOffice.org 3 dodatak sa podrškom za samoažuriranje možete preuzeti sa:
-http://extensions.services.openoffice.org/project/dict-sr
+Sve datoteke su izdate pod Gnuovom Slabijom opštom javnom licencom (GNU LGPL) kako je objavljuje Zadužbina za slobodni softver (FSF); bilo verzije 3 te Licence, bilo (po vašem nahođenju) koje novije verzije. 
 
-Zasnovano na dict-sr izdanju 2010-08-18, Goran Rakić <grakic@devbase.net>
+Dozvoljena je upotreba ovog izdanja rečnika pod uslovima Moziline javne licence u verziji 2.0 ili novije (MPL) kao i pod uslovima Gnuove Opšte javne licence u verziji 3 ili novije (GNU GPL).
 
-Za sugestije i ispravke pridružite nam se na javnoj dopisnoj listi
-http://groups.google.com/group/proverapisanja
+Dozvoljena je upotreba ovog izdanja rečnika pod uslovima Kriejtiv komons Autorstvo-Deliti pod istim uslovima 3.0 Unported licencom (Creative Commons BY-SA Unported) kako je objavljuje organizacija Kriejtiv komons.
 
+Provera pisanja je zasnovana na srpskom Hunspell rečniku koji je priredio Milutin Smiljanić (msmiljanic.gm@gmail.com).
 
-Licenciranje:
-Rečnik provera pisanja za srpski jezik je objavljen pod razdvojenom trostrukom
-licencom GNU Slabijom optšom javnom licencom (GNU LGPL) 2.1 ili novijom /
-Mozila Javnom licencom (MPL) 1.1 ili novijom / GNU Opštom javnom licencom 2 ili
-novijom, dajući Vam izbor jednog od tri skupa odredbi ovih licenci za slobodan
-softver. Dodatno rečnik možete da koristite i pod uslovima Krijetiv Komons
-licence Autorstvo-Deli pod istim uslovima 3.0 nepreneseno (CC BY-SA 3.0
-Unported).
+Rečnik prekriva 3,4 miliona reči i oblika.
+
