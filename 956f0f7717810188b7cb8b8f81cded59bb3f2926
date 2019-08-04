@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "22a6cffe_04d8d4b3",
+        "filename": "README_xx_XX.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-08-04T19:39:35Z",
+      "side": 1,
+      "message": "Please include the revision number in the link, so the history can be traced back easier. \n\n  https://cs.chromium.org/chromium/src/third_party/hunspell_dictionaries/en_US.aff?rcl\u003d3874188bd69fe67a825d07584c74451e45063e95",
+      "range": {
+        "startLine": 7,
+        "startChar": 5,
+        "endLine": 7,
+        "endChar": 15
+      },
+      "revId": "956f0f7717810188b7cb8b8f81cded59bb3f2926",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e388a31_3cc18f93",
+        "filename": "xx_XX.dic",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-08-04T19:39:35Z",
+      "side": 1,
+      "message": "Please indicate in the readme that typographit is supposed to be never suggested and never underlined as misspelled.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 15
+      },
+      "revId": "956f0f7717810188b7cb8b8f81cded59bb3f2926",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
