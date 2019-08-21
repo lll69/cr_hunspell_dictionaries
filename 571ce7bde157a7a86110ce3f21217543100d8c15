@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d9e4a524_fb822c84",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-08-21T14:43:35Z",
+      "side": 1,
+      "message": "Please delete the trailing space.",
+      "range": {
+        "startLine": 229,
+        "startChar": 70,
+        "endLine": 229,
+        "endChar": 71
+      },
+      "revId": "571ce7bde157a7a86110ce3f21217543100d8c15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "547ca6cd_0ece6b5f",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-08-21T14:43:35Z",
+      "side": 1,
+      "message": "Please delete the trailing space.",
+      "range": {
+        "startLine": 230,
+        "startChar": 75,
+        "endLine": 230,
+        "endChar": 76
+      },
+      "revId": "571ce7bde157a7a86110ce3f21217543100d8c15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "64302e65_1cb2c45c",
+        "filename": "README_sr.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2019-08-21T14:43:35Z",
+      "side": 1,
+      "message": "This repository does not yet have any GPL3 dictionaries, so that would require a longer review. \n\nAre these dictionaries available as dual license (MPL/GPL) or tri-license (MPL/GPL/LGPL)? That would speed up the review a bit.\n\nApache and MIT licenses also have been used in this repository before.",
+      "range": {
+        "startLine": 4,
+        "startChar": 25,
+        "endLine": 4,
+        "endChar": 62
+      },
+      "revId": "571ce7bde157a7a86110ce3f21217543100d8c15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
