@@ -16153,9 +16153,9 @@ centerfold/MS
 centerpiece/MS
 centigrade
 centigram/SM
-centilitre/MS
+centiliter/MS
 centime/SM
-centimetre/MS
+centimeter/MS
 centipede/SM
 central/SMY
 centralism
@@ -19488,12 +19488,12 @@ decidable/U
 decide/BZGDRS
 decided/Y
 deciduous
-decilitre/MS
+deciliter/MS
 decimal/SM
 decimalization
 decimate/DSGN
 decimation/M
-decimetre/MS
+decimeter/MS
 decipherable/UI
 decision/IM
 decisions
@@ -26491,7 +26491,7 @@ hectare/SM
 hectic
 hectically
 hectogram/SM
-hectometre/MS
+hectometer/MS
 hector/SMDG
 hedge/DRSMZG
 hedgehog/MS
@@ -29462,8 +29462,8 @@ kilobyte/SM
 kilocycle/SM
 kilogram/SM
 kilohertz/M
-kilolitre/MS
-kilometre/MS
+kiloliter/MS
+kilometer/MS
 kiloton/SM
 kilowatt/SM
 kilt/MDRS
@@ -30424,6 +30424,7 @@ lit/ZR
 litany/SM
 litchi/MS
 lite
+liter/M
 literacy/M
 literal/SMYP
 literalness/M
@@ -30451,7 +30452,6 @@ litigious/P
 litigiousness/M
 litmus/M
 litotes/M
-litre/SM
 litter/MDRSZG
 litterateur/MS
 litterbug/MS
@@ -31843,7 +31843,6 @@ methyl/M
 meticulous/YP
 meticulousness/M
 metier/MS
-metre/SM
 metric/S
 metrical/Y
 metricate/GNDS
@@ -31902,7 +31901,6 @@ micromanagement/M
 micromanager/M
 micrometeorite/SM
 micrometer/MS
-micrometre/MS
 micron/MS
 microorganism/MS
 microphone/SM
@@ -32016,8 +32014,8 @@ millet/M
 milliard/MS
 millibar/MS
 milligram/MS
-millilitre/MS
-millimetre/MS
+milliliter/MS
+millimeter/MS
 milliner/MS
 millinery/M
 milling/M
