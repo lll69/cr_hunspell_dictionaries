@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "427e43c8_8c6d77f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-01T09:57:26Z",
+      "side": 1,
+      "message": "hmm, if every update to the .dic file requires a new .bdic and that needs to be updated internally on Google mirrors, maybe i squash all these changes into one ?\n\nthis also covers https://crrev.com/c/3493624",
+      "revId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
