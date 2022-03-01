@@ -16,6 +16,23 @@
       "message": "LGTM \n\nJosh, should the en-US.bdic file be regenerated?",
       "revId": "711a26770ba0e03ddfa18792dec74d7ad1d4155e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d99ae88_2082eaff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002114
+      },
+      "writtenOn": "2022-03-01T14:47:43Z",
+      "side": 1,
+      "message": "This was covered in https://crrev.com/c/3495245",
+      "revId": "711a26770ba0e03ddfa18792dec74d7ad1d4155e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
