@@ -39,6 +39,30 @@
       },
       "revId": "6ee5715995f28c6490272ee6195e551b27c1a96e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "deab9596_f3c517d8",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-02T20:42:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a89de4cd_39face20",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 3
+      },
+      "revId": "6ee5715995f28c6490272ee6195e551b27c1a96e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
