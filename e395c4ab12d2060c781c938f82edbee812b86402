@@ -158,6 +158,42 @@
       "parentUuid": "4bc35369_f367fdf7",
       "revId": "e395c4ab12d2060c781c938f82edbee812b86402",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "639497ef_59ff0b05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-02T17:11:03Z",
+      "side": 1,
+      "message": "not sure which \"point\" you\u0027re referring to.  iiuc, once the deps roll and use the new 10-0 dics, deleting the old ones are fine.  which is what i set Cq-Depend to here.",
+      "parentUuid": "56ee6ab0_e1bd6fff",
+      "revId": "e395c4ab12d2060c781c938f82edbee812b86402",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ba5015b_55294929",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-02T17:11:03Z",
+      "side": 1,
+      "message": "8-0 \u0026 7-1 are already deleted ?  where are you seeing them ?",
+      "parentUuid": "f3b2c49f_48fe28ee",
+      "revId": "e395c4ab12d2060c781c938f82edbee812b86402",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
