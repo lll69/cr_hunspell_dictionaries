@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dc2f167_a6b96838",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-02T21:30:10Z",
+      "side": 1,
+      "message": "Thanks for the change, Anthony! You\u0027ll also want to create the 10-1.bdic files in this CL via the convert_dict tool. Instructions on using it start at step 3 in this file: https://docs.google.com/document/d/1yvKBOLLfq4w_loz4RMbIoEI-YaO1o8Vpdfn6XmCjgGE/edit#heading\u003dh.y6cmje5guvki (internal). It sounds like the minor version is updated when only dic_delta files are modified, hence using 10-1 rather than 11-0.",
+      "revId": "8d535304d8e79f72940cced27e51c706a7a40d12",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
