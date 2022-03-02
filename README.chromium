@@ -28,6 +28,7 @@ URL: http://bgoffice.sourceforge.net/
      http://techiaith.cymru/hunspell/cy_GB/
      https://github.com/hyspell/HySpell_3.0.1/tree/master/Dictionaries/Dictr
      https://github.com/msmiljan/srdict_chromium
+     https://cgit.freedesktop.org/libreoffice/dictionaries/tree/ne_NP
 
 License: MPL 1.1/GPL 2.0/LGPL 2.1/LPGL 3.0
 Security Critical: no
@@ -136,6 +137,8 @@ lt_LT:  Added words.
 lv_LV:  Added words
 
 nb_NO:  Added words
+
+ne_NP:  No changes
 
 nl_NL:  Added words
 
