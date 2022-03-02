@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f674583_c5a63c6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-02T20:42:00Z",
+      "side": 1,
+      "message": "LGTM! Thanks for this one as well :)",
+      "revId": "1699d07f9ab4e6fdbcfa72d484847ffef12e4551",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72874746_b38d9e6b",
+        "filename": "update_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-02T20:42:00Z",
+      "side": 1,
+      "message": "Looks like the archive is now versioned like the wordlist zips above, e.g. https://github.com/brown-uk/dict_uk/releases/latest/download/hunspell-uk_UA_5.6.0.zip",
+      "range": {
+        "startLine": 34,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 42
+      },
+      "revId": "1699d07f9ab4e6fdbcfa72d484847ffef12e4551",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
