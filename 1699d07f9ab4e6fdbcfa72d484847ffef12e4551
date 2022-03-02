@@ -39,6 +39,30 @@
       },
       "revId": "1699d07f9ab4e6fdbcfa72d484847ffef12e4551",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd4b49f8_c4a0a7cc",
+        "filename": "update_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-02T20:58:43Z",
+      "side": 1,
+      "message": "ah, i missed they attached the dict as a sep archive.  i was trying the source and it didn\u0027t make any sense.\n\nlet me do this as a sep commit because it will refresh the dictionary significantly which will require a bdic bump there.",
+      "parentUuid": "72874746_b38d9e6b",
+      "range": {
+        "startLine": 34,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 42
+      },
+      "revId": "1699d07f9ab4e6fdbcfa72d484847ffef12e4551",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
