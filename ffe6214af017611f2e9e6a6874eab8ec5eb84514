@@ -50,134 +50,24 @@
       "message": "i\u0027ve verified SpellCheckTest still passes after updating the constants to use 10-0",
       "revId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
-    }
-  ],
-  "submitRequirementResults": [
-    {
-      "submitRequirement": {
-        "name": "Code-Owners",
-        "description": {
-          "value": "User with the code owner override approved the change"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "has:enabled_code-owners"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "has:approval_code-owners"
-        },
-        "overrideExpression": {
-          "value": {
-            "expressionString": "label:Owners-Override\u003d+1"
-          }
-        },
-        "allowOverrideInChildProjects": true
-      },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"has:enabled_code-owners"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["has:enabled_code-owners"],"failingAtoms":[]}
-      },
-      "submittabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"has:approval_code-owners"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["has:approval_code-owners"],"failingAtoms":[]}
-      },
-      "overrideExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Owners-Override=+1"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Owners-Override=+1"]}
-      },
-      "patchSetCommitId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
     },
     {
-      "submitRequirement": {
-        "name": "Code-Review",
-        "description": {
-          "value": "Submit requirement for the \u0027Code-Review\u0027 label"
-        },
-        "applicabilityExpression": {},
-        "submittabilityExpression": {
-          "expressionString": "label:Code-Review\u003dMAX -label:Code-Review\u003dMIN"
-        },
-        "overrideExpression": {
-          "value": {
-            "expressionString": "label:Bot-Commit\u003d+1"
-          }
-        },
-        "allowOverrideInChildProjects": true
+      "unresolved": false,
+      "key": {
+        "uuid": "485dabc0_10d24cba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
       },
-      "applicabilityExpressionResult": {},
-      "submittabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Code-Review=MAX -label:Code-Review=MIN"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["label:Code-Review=MAX"],"failingAtoms":["label:Code-Review=MIN"]}
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
       },
-      "overrideExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Bot-Commit=+1"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Bot-Commit=+1"]}
-      },
-      "patchSetCommitId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
-    },
-    {
-      "submitRequirement": {
-        "name": "Commit-Queue",
-        "description": {
-          "value": "Submit requirement for the \u0027Commit-Queue\u0027 label"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "is:false"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "is:true"
-        },
-        "overrideExpression": {},
-        "allowOverrideInChildProjects": true
-      },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
-      },
-      "submittabilityExpressionResult": {},
-      "overrideExpressionResult": {},
-      "patchSetCommitId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
-    },
-    {
-      "submitRequirement": {
-        "name": "Verified",
-        "description": {
-          "value": "Submit requirement for the \u0027Verified\u0027 label"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "is:false"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "is:true"
-        },
-        "overrideExpression": {},
-        "allowOverrideInChildProjects": true
-      },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
-      },
-      "submittabilityExpressionResult": {},
-      "overrideExpressionResult": {},
-      "patchSetCommitId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
+      "writtenOn": "2022-03-02T04:17:43Z",
+      "side": 1,
+      "message": "it seems there\u0027s two spelling components ?  which should be used for the dictionaries ?  component:UI\u003eBrowser\u003eLanguage\u003eSpellcheck \u0026 component:Blink\u003eEditing\u003eSpellcheck.\n\nalso, if you\u0027re going to scoop up ones like that, https://crbug.com/1135227 would be good to do at the same time.",
+      "parentUuid": "16f9dbbd_835695b3",
+      "revId": "ffe6214af017611f2e9e6a6874eab8ec5eb84514",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
