@@ -28,6 +28,7 @@ URL: http://bgoffice.sourceforge.net/
      http://techiaith.cymru/hunspell/cy_GB/
      https://github.com/hyspell/HySpell_3.0.1/tree/master/Dictionaries/Dictr
      https://github.com/msmiljan/srdict_chromium
+     https://cgit.freedesktop.org/libreoffice/dictionaries/tree/ne_NP
 
 License: MPL 1.1/GPL 2.0/LGPL 2.1/LPGL 3.0
 Security Critical: no
@@ -134,6 +135,8 @@ lt_LT:  Added words.
         Added some words to .dic file with the ! flag to mark them forbidden/nosuggest.
 
 lv_LV:  Added words
+
+ne_NP:  No changes
 
 nb_NO:  Added words
 
