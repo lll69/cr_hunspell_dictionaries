@@ -104,6 +104,24 @@
       "message": "Not sure if we have docs on this somewhere, but it\u0027s too early to do this step at this point. ",
       "revId": "e395c4ab12d2060c781c938f82edbee812b86402",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5513a93e_661a6a1a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2022-03-02T04:15:12Z",
+      "side": 1,
+      "message": "ok, i added a cq-depend on the CL that updates the references in the chromium code, so should be safe to CR+1 again :)",
+      "parentUuid": "0fbd816d_f471d9b9",
+      "revId": "e395c4ab12d2060c781c938f82edbee812b86402",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
