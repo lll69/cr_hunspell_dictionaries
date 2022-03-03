@@ -16,6 +16,23 @@
       "message": "i certainly have no idea about this language and i wasn\u0027t able to reproduce the old state to check the IGNORE behavior",
       "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e699b575_642b4f26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-03T23:22:45Z",
+      "side": 1,
+      "message": "LGTM! I think we\u0027ll probably want to find someone who reads Ukrainian and can vet that this doesn\u0027t break things, but we should be able to get up to the spellcheck_common.cc portion of the change before then. That\u0027ll also make it easier to get a modified version of Chrome into the hands of that Ukrainian speaker :) Thanks again for the change, Mike!",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
