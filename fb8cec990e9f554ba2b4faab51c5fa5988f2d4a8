@@ -33,134 +33,59 @@
       "message": "LGTM! I think we\u0027ll probably want to find someone who reads Ukrainian and can vet that this doesn\u0027t break things, but we should be able to get up to the spellcheck_common.cc portion of the change before then. That\u0027ll also make it easier to get a modified version of Chrome into the hands of that Ukrainian speaker :) Thanks again for the change, Mike!",
       "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
-    }
-  ],
-  "submitRequirementResults": [
-    {
-      "submitRequirement": {
-        "name": "Code-Owners",
-        "description": {
-          "value": "User with the code owner override approved the change"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "has:enabled_code-owners"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "has:approval_code-owners"
-        },
-        "overrideExpression": {
-          "value": {
-            "expressionString": "label:Owners-Override\u003d+1"
-          }
-        },
-        "allowOverrideInChildProjects": true
-      },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"has:enabled_code-owners"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["has:enabled_code-owners"],"failingAtoms":[]}
-      },
-      "submittabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"has:approval_code-owners"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["has:approval_code-owners"],"failingAtoms":[]}
-      },
-      "overrideExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Owners-Override=+1"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Owners-Override=+1"]}
-      },
-      "patchSetCommitId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
     },
     {
-      "submitRequirement": {
-        "name": "Code-Review",
-        "description": {
-          "value": "Submit requirement for the \u0027Code-Review\u0027 label"
-        },
-        "applicabilityExpression": {},
-        "submittabilityExpression": {
-          "expressionString": "label:Code-Review\u003dMAX -label:Code-Review\u003dMIN"
-        },
-        "overrideExpression": {
-          "value": {
-            "expressionString": "label:Bot-Commit\u003d+1"
-          }
-        },
-        "allowOverrideInChildProjects": true
+      "unresolved": false,
+      "key": {
+        "uuid": "2096393a_a671ada3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
       },
-      "applicabilityExpressionResult": {},
-      "submittabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Code-Review=MAX -label:Code-Review=MIN"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["label:Code-Review=MAX"],"failingAtoms":["label:Code-Review=MIN"]}
+      "lineNbr": 0,
+      "author": {
+        "id": 1317232
       },
-      "overrideExpressionResult": {
-        "value": {"expression":{"expressionString":"label:Bot-Commit=+1"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Bot-Commit=+1"]}
-      },
-      "patchSetCommitId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
+      "writtenOn": "2022-03-08T18:27:46Z",
+      "side": 1,
+      "message": "To check if IGNORE works you can try \"паляни́ця\" - the stress symbol (U+0301) should be ignored and word recognized as correct on.",
+      "parentUuid": "d30936ca_ad07ca04",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
-      "submitRequirement": {
-        "name": "Commit-Queue",
-        "description": {
-          "value": "Submit requirement for the \u0027Commit-Queue\u0027 label"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "is:false"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "is:true"
-        },
-        "overrideExpression": {},
-        "allowOverrideInChildProjects": true
+      "unresolved": false,
+      "key": {
+        "uuid": "55f33a3a_37eebbd2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
       },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
+      "lineNbr": 0,
+      "author": {
+        "id": 1317232
       },
-      "submittabilityExpressionResult": {},
-      "overrideExpressionResult": {},
-      "patchSetCommitId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
+      "writtenOn": "2022-03-08T18:27:46Z",
+      "side": 1,
+      "message": "I am that someone who reads Ukrainian, but with the war going on it was really hard to concentrate on things like this. I\u0027ll try to test this out though in the next few days.",
+      "parentUuid": "e699b575_642b4f26",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
-      "submitRequirement": {
-        "name": "Verified",
-        "description": {
-          "value": "Submit requirement for the \u0027Verified\u0027 label"
-        },
-        "applicabilityExpression": {
-          "value": {
-            "expressionString": "is:false"
-          }
-        },
-        "submittabilityExpression": {
-          "expressionString": "is:true"
-        },
-        "overrideExpression": {},
-        "allowOverrideInChildProjects": true
+      "unresolved": false,
+      "key": {
+        "uuid": "33275eb7_6816bfd1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
       },
-      "applicabilityExpressionResult": {
-        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
+      "lineNbr": 0,
+      "author": {
+        "id": 1317232
       },
-      "submittabilityExpressionResult": {},
-      "overrideExpressionResult": {},
-      "patchSetCommitId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
-      "legacy": {
-        "value": false
-      },
-      "forced": {},
-      "hidden": {}
+      "writtenOn": "2022-03-08T18:27:46Z",
+      "side": 1,
+      "message": "so I\u0027ve dropped new file into  ~/.config/google-chrome/Dictionaries/uk-UA-5-0.bdic\nBut when I try it I don\u0027t see a fix for one of the fixes from v5.6.0 that should be in: монокорпусниий should be highlighted\nUnless I am doing something wrong (it\u0027s been a while since I prepared the previous chrome dictionary version)",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
