@@ -122,6 +122,41 @@
       "parentUuid": "2096393a_a671ada3",
       "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "225bba34_db21a9cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-08T22:21:40Z",
+      "side": 1,
+      "message": "Thank you for your help, Andriy! Stay safe!",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a8b96ba_2d713894",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-08T22:21:40Z",
+      "side": 1,
+      "message": "Thank you so much for your help, Andriy! If you want to test this dictionary change locally, you can either:\n a) Build Chrome with an updated spellcheck_common.cc, as in https://chromium-review.googlesource.com/c/chromium/src/+/3497572. This will cause it to fetch and use the new uk-UA-5-0.bdic file from Lorry.\n b) You could instead rename the 5-0 file to 4-0, which should not require a custom build.\n\nI\u0027ve built a version of Chrome with that CL patched in and it looks like we\u0027re seeing the desired behavior you described:\n - паляни́ця is ignored/not marked as misspelled.\n - монокорпусниий is marked as misspelled and is underlined.\n - I also pasted a Ukranian news article into a textarea and the results seem promising. While there were some occasional words marked as misspelled (like Премʼєр-міністре), overall the text was correctly spelled. The article I used: https://www.ukrinform.ua/rubric-ato/3424036-zelenskij-britancam-znajdit-sposib-zrobiti-bezpecnim-nase-ukrainske-nebo.html.",
+      "parentUuid": "33275eb7_6816bfd1",
+      "revId": "fb8cec990e9f554ba2b4faab51c5fa5988f2d4a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
