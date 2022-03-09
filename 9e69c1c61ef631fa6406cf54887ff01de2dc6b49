@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c3f2898_4163b878",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2022-03-09T19:38:35Z",
+      "side": 1,
+      "message": "LGTM! Thanks, Anthony :)",
+      "revId": "9e69c1c61ef631fa6406cf54887ff01de2dc6b49",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
