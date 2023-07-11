@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d268ab9e_8361e1f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386944
+      },
+      "writtenOn": "2023-07-11T04:18:29Z",
+      "side": 1,
+      "message": "Submitting as requested by Anne. (Anne does not have permission to press submit.)",
+      "revId": "bafc88d2f3acf75b0a38983c61d98de16019df0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
