@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c41ffb96_16841691",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1378025
+      },
+      "writtenOn": "2024-10-10T04:19:03Z",
+      "side": 1,
+      "message": "jsca: ptal, this one doesn\u0027t have a gerrit owner :/",
+      "revId": "56a3d9d2b00cc6c417e776ba48643c5056308035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
