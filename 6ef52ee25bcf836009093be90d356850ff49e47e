@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8b20469_93167efc",
+        "filename": "af_ZA/README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1553262
+      },
+      "writtenOn": "2025-09-19T05:38:58Z",
+      "side": 1,
+      "message": "If these are permanent manuals, we should add the bugs for each of them.",
+      "revId": "6ef52ee25bcf836009093be90d356850ff49e47e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
