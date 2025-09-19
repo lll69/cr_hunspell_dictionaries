@@ -1,6 +1,7 @@
 Name: A Faroese spellchecking dictionary
 URL: http://www.stava.fo/
 Version: 1.0
+Update Mechanism: Manual
 License File: LICENSE_en_US.txt
 Security Critical: no
 Shipped: yes

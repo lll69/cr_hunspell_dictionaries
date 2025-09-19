@@ -35,6 +35,7 @@ Security Critical: no
 Shipped: yes
 Version: N/A
 Revision: DEPS
+Update Mechanism: Manual
 
 This folder contains the following:
 
