@@ -16,6 +16,24 @@
       "message": "If these are permanent manuals, we should add the bugs for each of them.",
       "revId": "6ef52ee25bcf836009093be90d356850ff49e47e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "922dd0d0_daf2b507",
+        "filename": "af_ZA/README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1378662
+      },
+      "writtenOn": "2025-10-14T01:14:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8b20469_93167efc",
+      "revId": "6ef52ee25bcf836009093be90d356850ff49e47e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
