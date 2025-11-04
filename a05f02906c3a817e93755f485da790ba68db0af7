@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "969b1bd2_80ce6e91",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1244248
+      },
+      "writtenOn": "2025-11-04T09:16:04Z",
+      "side": 1,
+      "message": "Should this reflect that some files are under the GPL 3.0 too?",
+      "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
