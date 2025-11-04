@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2075ce0f_e98c18b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1197444
+      },
+      "writtenOn": "2025-11-04T23:00:55Z",
+      "side": 1,
+      "message": "I\u0027ve now included the README, license, and license (gl).",
+      "parentUuid": "dac5c404_9964c24e",
+      "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "969b1bd2_80ce6e91",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-11-04T09:16:04Z",
       "side": 1,
       "message": "Should this reflect that some files are under the GPL 3.0 too?",
+      "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78a67e13_e7bb949b",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1197444
+      },
+      "writtenOn": "2025-11-04T23:00:55Z",
+      "side": 1,
+      "message": "oops good catch. Actually, I found an older CL that added a new spellcheck language: https://chromium.googlesource.com/chromium/deps/hunspell_dictionaries/+/83f4659730b4de886afa5ea19f71f332a009d2ee, so I\u0027ve updated the CL to match the same things that it does.",
+      "parentUuid": "969b1bd2_80ce6e91",
       "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
