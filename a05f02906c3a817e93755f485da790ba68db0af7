@@ -87,6 +87,24 @@
       "parentUuid": "78a67e13_e7bb949b",
       "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8162837e_01bbbcd1",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1197444
+      },
+      "writtenOn": "2025-11-05T02:34:44Z",
+      "side": 1,
+      "message": "Ack, I didn\u0027t want to add a country code myself since I\u0027m not familiar with this language. The dictionary is for generic \"gl\" so I\u0027ll keep that as is.",
+      "parentUuid": "6472702f_ad664864",
+      "revId": "a05f02906c3a817e93755f485da790ba68db0af7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
