@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb27d86a_bce576ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-28T05:22:36Z",
+      "side": 1,
+      "message": "Hi Mike,\n\n(I added you as you\u0027ve committed to this repo more than most, plus no formal owners. Please add others as appropriate)\n\nThis CL has two goals:\n\n1. Make the naming of the dictionary source files consistent. Instead of a mix of `xy_ZW.*` and `xy-ZW.*`, use the former across the board. (`.bdic` files already use hyphens consistently.)\n\n   Note that the naming issue was causing the Bokmal dictionary to be miscompiled:\n   ```\n   $ /path/to/convert_dict nb_NO\n   Reading nb_NO.aff ...\n   Reading nb_NO.dic ...\n   nb_NO.dic_delta not found.   \u003c----- O_O\n   Serializing...\n   Verifying...\n   Writing nb_NO.bdic ...\n   ```\n\n2. Add a script to generate the `.bdic` files, sort of like a makefile but adapted to local conventions. This not only makes the process less error-prone, it makes it more approachable/discoverable to outside parties.\n\n   (In fact, if you `rm *.bdic` and run the script, a few of the output files besides Bokmal are different from what is currently committed...)\n\nThe script is currently quite minimal, taking the path of `convert_dict` in an env var. Let me know if you\u0027d like to see any particular elaboration on it.",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
