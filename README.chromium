@@ -136,7 +136,7 @@ hi_IN:  Added words
 
 hr_HR:  Added words
 
-hu-HU:  Added words
+hu_HU:  Added words
 
 hy:     Removed a newline on line 6002 (word and affixes were split on 2 lines,
           probably by mistake, and that broke our convert_dict)
