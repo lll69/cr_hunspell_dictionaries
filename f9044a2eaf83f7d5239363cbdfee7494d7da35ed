@@ -33,6 +33,24 @@
       "message": "should run the formatter on the file",
       "revId": "f9044a2eaf83f7d5239363cbdfee7494d7da35ed",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85297659_6670e40b",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T20:26:47Z",
+      "side": 1,
+      "message": "No problem. (Might be good to have that in a presubmit hook)\n\nI tweaked the formatting of the `BDIC_VERSIONS` dict for better future-proof-ness, and made sure the formatter won\u0027t mess with it again.",
+      "parentUuid": "51a601fb_c6439cda",
+      "revId": "f9044a2eaf83f7d5239363cbdfee7494d7da35ed",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
