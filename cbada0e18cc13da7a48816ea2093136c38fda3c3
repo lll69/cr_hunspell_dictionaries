@@ -36,6 +36,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c72863f_d210023f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "Was thinking argparse might be overkill, with the single arg, but it works for self-documentation.\n\nI made the `convert_dict` arg an option rather than a positional parameter, since the latter would likely be expected to be dictionary names.",
+      "parentUuid": "478d3578_af3fa800",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "549f7794_2e735fe4",
@@ -49,6 +67,24 @@
       "writtenOn": "2026-01-28T06:25:18Z",
       "side": 1,
       "message": "if you use this instead of chdiring, you wouldn\u0027t have to construct Path on the fly as much\n\n```\n        for dic_file in DIR / f\"{name}.dic\", DIR / name / f\"{name}.dic\":\n```",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f783b5e0_2f924b4c",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "The chdir\u0027ing is mainly to avoid passing/showing super-long file paths. But the string interpolation works.",
+      "parentUuid": "549f7794_2e735fe4",
       "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -70,6 +106,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b686810_8de7c392",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "90e0147d_30bbed1b",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "673a09df_f2949660",
@@ -83,6 +137,24 @@
       "writtenOn": "2026-01-28T06:25:18Z",
       "side": 1,
       "message": "```suggestion\n        aff_file \u003d dic_file.with_suffix(\".aff\")\n```",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "154f3ef3_5b58b2eb",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "673a09df_f2949660",
       "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -104,6 +176,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "421508ea_3d962287",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "6ccc7049_c8075081",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7bf2fa06_74750df8",
@@ -121,6 +211,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1932af3b_4c7b7bbc",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "7bf2fa06_74750df8",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a0269a60_d830aa71",
@@ -134,6 +242,24 @@
       "writtenOn": "2026-01-28T06:25:18Z",
       "side": 1,
       "message": "this output isn\u0027t clear that it isn\u0027t actually doing anything",
+      "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1f44f6f_5b2b4eb0",
+        "filename": "convert_dictionaries.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-01-29T03:37:10Z",
+      "side": 1,
+      "message": "I tweaked the output convention, reflecting a \"dry run\" mode when the executable isn\u0027t specified. Is this clear enough? (I didn\u0027t want to prepend \"dry run\" to every line...)",
+      "parentUuid": "a0269a60_d830aa71",
       "revId": "cbada0e18cc13da7a48816ea2093136c38fda3c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
