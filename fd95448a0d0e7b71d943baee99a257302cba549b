@@ -86,6 +86,41 @@
       "parentUuid": "78627405_7ad73830",
       "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d76ba6c_214cbd7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2026-02-13T09:26:25Z",
+      "side": 1,
+      "message": "Hey Daniel! Yep, that\u0027s exactly the map I recall. Again I\u0027m very hazy on this, but I think this is the code that winds up grabbing the new dicts from gstatic fileserving when updates happen? Seems a little difficult to sync these two lists, so not worth blocking the CL on, but maybe a link to that file if it seems useful.\n\ncuianthony@ is on the team that (used to?) own spellchecker, and had made some spellchecker changes, so he may be the next contact to check with. Apologies for the goose chase!",
+      "parentUuid": "1166a31d_b871b008",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a7f5a2f_bbb42c84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376334
+      },
+      "writtenOn": "2026-02-13T09:26:25Z",
+      "side": 1,
+      "message": "Thanks for the reply, Daniel!",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
