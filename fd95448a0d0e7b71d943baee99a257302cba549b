@@ -139,6 +139,23 @@
       "parentUuid": "8a7f5a2f_bbb42c84",
       "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdfa407d_c5c10e4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-02-16T10:36:40Z",
+      "side": 1,
+      "message": "Hi Anthony,\n\nAm needing a second reviewer for some updates to the spellcheck-dictionaries build. I understand you are/were part of the team responsible for the spell checker. If that\u0027s no longer your role, could you point me to the right person?",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
