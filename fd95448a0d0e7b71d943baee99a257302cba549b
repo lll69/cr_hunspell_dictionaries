@@ -212,6 +212,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebae6c58_c887373c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-02-17T21:20:47Z",
+      "side": 1,
+      "message": "Thanks for the detective work, I will get in touch with them!\n\nI\u0027ve added the comment---let me know if that needs any tweaking---and fixed the license syntax issue in `README.chromium` that Jordan brought up earlier.",
+      "parentUuid": "ea7471c5_3ddafed0",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6d0d8a3_ad5cd44c",
