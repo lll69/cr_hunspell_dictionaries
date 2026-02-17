@@ -176,6 +176,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f98c5e47_c3409b2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3744583
+      },
+      "writtenOn": "2026-02-17T20:04:36Z",
+      "side": 1,
+      "message": "Hi Anthony! You worked in this repo long enough ago that I didn\u0027t approach you initially :-]\n\nFor the immediate, Josh pointed out that there is another place in the code that needs to be synced with these dictionary versions, over [here](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/components/spellcheck/common/spellcheck_common.cc#122). While I doubt anyone has the wherewithal to implement a nice generated-from-common-spec solution for this, do you think a comment like \"if you update anything here, make the same update over there\" would be appropriate?\n\nIt would be good to find (rudimentary) owners for this... something I\u0027d like to do after this CL is move the `.bdic` files into a subdirectory. Then I can adjust the tarball build to include the dictionary sources, and exclude the binary files (which can only be done at the directory level [here](https://chromium.googlesource.com/chromium/tools/build/+/refs/heads/main/recipes/recipe_modules/chromium/resources/export_tarball.py#30)).",
+      "parentUuid": "8a0047cb_e99e1ff5",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6d0d8a3_ad5cd44c",
