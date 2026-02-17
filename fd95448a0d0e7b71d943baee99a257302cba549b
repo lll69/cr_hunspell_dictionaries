@@ -203,6 +203,30 @@
       },
       "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "755c79bd_4a6fe678",
+        "filename": "README.chromium",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 3388142
+      },
+      "writtenOn": "2026-02-17T08:02:24Z",
+      "side": 1,
+      "message": "Sorry to hear you\u0027re having trouble, I\u0027ll ping some of the owners. Worst case scenario, you could get someone to use Owners Override +1 to bypass the owner.\n\nYou can add \"Metadata-Validate-Bypass: It was like that when I found it and I\u0027ll definitely fix it later\" to bypass the check (or some other reason).",
+      "parentUuid": "78732783_6b7a3b37",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 33,
+        "endChar": 50
+      },
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
