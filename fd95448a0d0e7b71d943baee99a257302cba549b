@@ -158,6 +158,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a0047cb_e99e1ff5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1449429
+      },
+      "writtenOn": "2026-02-17T17:55:07Z",
+      "side": 1,
+      "message": "Hey Daniel, thanks for the CL! Ya, unfortunately our team used to maintain spellcheck code but has since moved off of it, and sadly AFAIK this is one area that isn\u0027t clearly owned anymore. I have pretty much no context anymore, but could definitely provide the second vote you need as Mike\u0027s review looks thorough. I\u0027ll double check on whether there are other pseudo-owners of this code.",
+      "parentUuid": "fdfa407d_c5c10e4c",
+      "revId": "fd95448a0d0e7b71d943baee99a257302cba549b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6d0d8a3_ad5cd44c",
